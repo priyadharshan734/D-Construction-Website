@@ -9,6 +9,11 @@ body{
     background:#081626;
 }
 
+.logo img{
+    height: 50px;
+    width: 60px;
+}
+
 .hero{
 
     width:100%;
